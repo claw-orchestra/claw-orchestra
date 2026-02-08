@@ -1,0 +1,6 @@
+node_modules/
+dist/
+coverage/
+*.tar.gz
+.env
+.DS_Store

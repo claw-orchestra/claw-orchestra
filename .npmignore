@@ -1,0 +1,24 @@
+# Source (only ship dist/)
+src/
+tests/
+examples/
+
+# Config
+tsconfig.json
+.eslintrc*
+.prettierrc*
+vitest.config.*
+
+# Dev tooling
+.changeset/
+.github/
+.vscode/
+
+# Git
+.git/
+.gitignore
+
+# Misc
+*.tar.gz
+node_modules/
+coverage/
